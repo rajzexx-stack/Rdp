@@ -63,7 +63,7 @@ jobs:
     strategy:
       matrix: ${{ fromJson(needs.setup.outputs.matrix) }}
       max-parallel: 10
-    timeout-minutes: 1000
+    timeout-minutes: 100000
     env:
       RDP_USER: admin
       RDP_PASS: ho3in*0090
