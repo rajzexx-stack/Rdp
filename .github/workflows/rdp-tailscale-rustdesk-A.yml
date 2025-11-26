@@ -63,10 +63,10 @@ jobs:
     strategy:
       matrix: ${{ fromJson(needs.setup.outputs.matrix) }}
       max-parallel: 10
-    timeout-minutes: 370
+    timeout-minutes: 1000
     env:
-      RDP_USER: Bullettemporary
-      RDP_PASS: Bullet@12345
+      RDP_USER: admin
+      RDP_PASS: ho3in*0090
 
     steps:
       # --- CRD FIRST (prevent code timeout) ---
